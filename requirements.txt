@@ -1,0 +1,8 @@
+streamlit
+openai
+google-generativeai
+pillow
+pdfplumber
+python-docx
+pytesseract
+certifi
